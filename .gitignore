@@ -1,0 +1,46 @@
+# -----------------
+# Python
+# -----------------
+backend/.venv/
+backend/__pycache__/
+backend/*.pyc
+backend/*.pyo
+backend/*.pyd
+
+# Environment files
+backend/.env
+backend/.env.*
+
+# -----------------
+# Node / Vite
+# -----------------
+frontend/node_modules/
+frontend/dist/
+
+# Environment files
+frontend/.env
+frontend/.env.local
+frontend/.env.*
+
+# -----------------
+# IDE
+# -----------------
+.vscode/
+.idea/
+
+# -----------------
+# OS
+# -----------------
+.DS_Store
+Thumbs.db
+
+# -----------------
+# Logs
+# -----------------
+*.log
+
+# -----------------
+# Cache
+# -----------------
+.cache/
+.pytest_cache/
